@@ -13,8 +13,8 @@ export const personal = {
   phone: "+91 9656820872",
   github: "https://github.com/aswin-pa",
   githubHandle: "github.com/aswin-pa",
-  linkedin: "https://linkedin.com/in/aswin-p-a-3a22151bb",
-  linkedinHandle: "linkedin.com/in/aswin-p-a-3a22151bb",
+  linkedin: "https://linkedin.com/in/aswin--pa",
+  linkedinHandle: "linkedin.com/in/aswin--pa",
   resumeUrl: "/resume.pdf",
   status: "Open to Work",
   intro:
